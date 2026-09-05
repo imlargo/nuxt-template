@@ -10,6 +10,14 @@ export default defineNuxtConfig({
     '@nuxt/test-utils',
     '@nuxtjs/color-mode',
     '@nuxtjs/tailwindcss',
-    '@nuxtjs/storybook'
-  ]
+    '@nuxtjs/storybook',
+    'shadcn-nuxt'
+  ],
+
+  runtimeConfig: {
+    public: {
+      /** URL base del backend principal. Vacío = mismo origen. */
+      apiURL: ''
+    }
+  }
 })
